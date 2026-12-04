@@ -1,6 +1,7 @@
 #homework 3 question 6 : minimum and maximum (loop edition)
 
-myList = [ 0, 4, 6, -2, -13, 4, 32 ]
+# myList = [ 0, 4, 6, -2, -13, 4, 32 ]
+myList = []
 
 #for loop for min
 def minfl(x) :
